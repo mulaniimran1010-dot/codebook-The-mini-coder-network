@@ -1,33 +1,33 @@
 Social Network Data Analysis and Recommendation System Using Python
 About the Project
-This is my Python-based Data Science project. In this project, I worked with social network data stored in JSON files.
+This is my Python-based Data Science project. In this project, I worked with social network data stored in JSON files. 
 
 The main idea is to understand how users are connected with each other and what pages they are interested in. I used Python to convert JSON data into Python objects, display user connections, clean the data, and suggest new friends and pages based on users' interests.
 
 What I Did in This Project
-1. JSON to Python Object
 
+1. JSON to Python Object
 Loaded JSON files using Python.
 Converted JSON data into Python dictionaries and lists.
 Accessed user and page information.
-2. Show User Connections
 
+3. Show User Connections
 Displayed users and their friends.
 Showed connections between different users.
 Displayed pages liked by users.
-3. Data Cleaning
 
+5. Data Cleaning
 Removed users with missing names.
 Removed duplicate friend IDs.
 Cleaned unnecessary and duplicate records.
 Saved the cleaned data into a new JSON file.
-4. People Suggestions
 
+4. People Suggestions
 Found mutual friends between users.
 Suggested new people based on common connections.
 Avoided suggesting people who are already friends.
-5. Page Suggestions
 
+6. Page Suggestions
 Checked users' liked pages.
 Found common interests.
 Suggested new pages based on similar interests.
@@ -37,6 +37,7 @@ JSON
 Jupyter Notebook
 Python Lists, Dictionaries and Sets
 Project Files
+
 Social-Network-Recommendation-System/
 │
 ├── show_connection.ipynb
@@ -49,7 +50,9 @@ Social-Network-Recommendation-System/
 ├── cleaned_data2.json
 │
 └── README.md
+
 How to Run This Project
+
 Download or clone this repository.
 Install Python on your computer.
 Install Jupyter Notebook.
@@ -62,6 +65,7 @@ Start Jupyter Notebook:
 
 jupyter notebook
 What I Learned
+
 While working on this project, I learned how to:
 
 Work with JSON files in Python.
@@ -70,6 +74,7 @@ Clean and organize raw data.
 Understand user connections.
 Find mutual friends.
 Build basic people and page recommendation logic.
+
 Future Improvements
 In the future, I would like to improve this project by adding a simple user interface, data visualization, and more advanced recommendation techniques.
 
